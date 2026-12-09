@@ -3,11 +3,11 @@
 import { useState } from "react";
 
 const links = [
-  ["Beranda", "#beranda"],
-  ["Fitur", "#fitur"],
-  ["Proses", "#proses"],
-  ["Galeri", "#galeri"],
-  ["Nilai Mawaddah", "#testimoni"],
+  ["Beranda", "/"],
+  ["Fitur", "/fitur"],
+  ["Proses", "/#proses"],
+  ["Galeri", "/#galeri"],
+  ["Nilai Mawaddah", "/#testimoni"],
 ];
 
 export default function Header() {
@@ -16,7 +16,7 @@ export default function Header() {
   return (
     <header className="absolute inset-x-0 top-0 z-50">
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 sm:px-8 lg:px-12" aria-label="Navigasi utama">
-        <a className="inline-flex items-center" href="#beranda" aria-label="Mawaddah Indonesia, beranda">
+        <a className="inline-flex items-center" href="/" aria-label="Mawaddah Indonesia, beranda">
           <img className="h-9 w-auto sm:h-11" src="/assets/img/dekstop/logo_header.png" alt="Mawaddah Indonesia" />
         </a>
         <button
