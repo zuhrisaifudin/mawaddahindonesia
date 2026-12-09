@@ -4,20 +4,25 @@
   "description": "Landing Page for Mawaddah Indonesia",
   "main": "index.js",
   "scripts": {
-    "compile:sass": "node-sass sass/main.scss css/style.css -w"
+    "dev": "next dev --hostname 0.0.0.0",
+    "build": "next build",
+    "start": "next start --hostname 0.0.0.0"
   },
   "author": "Zuhri Saifudin",
   "license": "MIT",
   "devDependencies": {
-    "applicationinsights": "^1.0.1",
-    "body-parser": "^1.18.2",
-    "debug": "^3.1.0",
-    "express": "^4.16.2",
-    "node-sass": "^4.7.2",
-    "nodemon": "^1.14.12"
+    "@tailwindcss/postcss": "^4.3.5",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^4.3.5"
   },
-  "dependencies": {},
   "keywords": [
     "taaruf"
-  ]
+  ],
+  "dependencies": {
+    "motion": "^15.0.2",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "type": "module"
 }
